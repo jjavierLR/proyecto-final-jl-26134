@@ -1,9 +1,10 @@
-Proyecto Final Backend Node.js (26134)
+# Proyecto Final Backend Node.js (26134)
+
 🚀 Proyecto Final – Backend con Node.js, Express y Firebase
 Este proyecto implementa una API REST completa utilizando Node.js, Express, Firebase Firestore y JWT para autenticación.
 Forma parte del curso Back-End / Node JS – Comisión 26134.
 
-📂 Estructura del Proyecto
+ ## 📂 Estructura del Proyecto
 Código
 Proyecto_Final_JL_26134/
 │
@@ -44,10 +45,10 @@ dotenv
 
 cors
 
-🔐 Autenticación con JWT
+ ## 🔐 Autenticación con JWT
 El proyecto implementa autenticación basada en JSON Web Tokens.
 
-✔️ Generación del token
+ ### ✔️ Generación del token
 El token se genera en:
 
 Código
@@ -66,7 +67,7 @@ json
   "email": "admin@empresa.com",
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
 }
-✔️ Uso del token
+ ### ✔️ Uso del token
 En rutas protegidas:
 
 Código
@@ -77,7 +78,7 @@ POST /auth/login
 
 Devuelve un token JWT válido por 1 hora.
 
-🛒 Rutas de Productos
+ ### 🛒 Rutas de Productos
 📍 Públicas
 Método	Endpoint	Descripción
 GET	/api/products	Obtiene todos los productos
@@ -94,7 +95,7 @@ DELETE	/api/products/:id	Elimina un producto
 🧪 Ensayos de la API (GET / POST / PUT / DELETE)
 A continuación se documentan las pruebas reales realizadas sobre la API utilizando Thunder Client, siguiendo el flujo del proyecto y las clases del curso 26134.
 
-🔹 1. LOGIN – Obtener Token (JWT)
+ ## 🔹 1. LOGIN – Obtener Token (JWT)
 POST /auth/login
 
 Request
@@ -113,7 +114,7 @@ Este token se utiliza en todas las rutas protegidas:
 
 Código
 Authorization: Bearer TU_TOKEN
-🔹 2. GET – Obtener todos los productos
+## 🔹 2. GET – Obtener todos los productos
 GET /api/products
 
 Response (ejemplo real)
@@ -125,7 +126,7 @@ json
     "precio": 999
   }
 ]
-🔹 3. GET – Obtener producto por ID
+## 🔹 3. GET – Obtener producto por ID
 GET /api/products/9IdBTq6Mi1N1gkOOGta
 
 Response
@@ -135,7 +136,7 @@ json
   "nombre": "Producto de prueba",
   "precio": 999
 }
-🔹 4. POST – Crear producto (protegida)
+## 🔹 4. POST – Crear producto (protegida)
 POST /api/products/create
 
 Headers
@@ -155,7 +156,7 @@ json
   "nombre": "Producto de prueba",
   "precio": 999
 }
-🔹 5. PUT – Actualizar producto (protegida)
+##🔹 5. PUT – Actualizar producto (protegida)
 PUT /api/products/9IdBTq6Mi1N1gkOOGta
 
 Headers
@@ -179,7 +180,7 @@ json
     "precio": 1500
   }
 }
-🔹 6. DELETE – Eliminar producto (protegida)
+##🔹 6. DELETE – Eliminar producto (protegida)
 DELETE /api/products/BeisalIgS8P1CSTucGkd
 
 Headers
@@ -191,7 +192,7 @@ json
   "status": 200,
   "message": "Producto eliminado"
 }
-🔹 7. Errores manejados correctamente
+##🔹 7. Errores manejados correctamente
 Token inválido
 json
 {
@@ -208,6 +209,10 @@ json
 
 🗄️ Base de Datos: Firebase Firestore
 
+<img width="1350" height="715" alt="image" src="https://github.com/user-attachments/assets/8e944c7f-abda-4cc2-9cfc-0c825742db06" />
+
+
+
 Colección utilizada:
 
 Código
@@ -222,6 +227,7 @@ json
 }
 ⚙️ Variables de entorno (.env)
 env
+
 PORT=3000
 JWT_SECRET=super_secreto_26134
 
@@ -234,7 +240,7 @@ FIREBASE_APP_ID=TU_APP_ID
 
 
 
-🔐 Flujo de Autenticación JWT (Diagrama)
+## 🔐 Flujo de Autenticación JWT (Diagrama)
 txt
 ┌──────────────────────────────┐
 │        Cliente (Front)        │
@@ -291,7 +297,7 @@ txt
 │    documentos en "products"   │
 └──────────────────────────────┘
 
-🧩 Explicación breve del flujo:
+## 🧩 Explicación breve del flujo:
 
 El usuario inicia sesión con email y password.
 
@@ -309,7 +315,7 @@ Firestore realiza la operación y devuelve la respuesta.
 
 
 
-▶️ Cómo ejecutar el proyecto
+## ▶️ Cómo ejecutar el proyecto
 
 1️⃣ Instalar dependencias
 bash
@@ -348,9 +354,9 @@ json
   "message": "Token inválido"
 }
 
-📄 Licencia
+## 📄 Licencia
 Proyecto educativo – Comisión 26134.
 
-👤 Autor
+## 👤 Autor
 Joender Javier Luque Rodríguez  
 Backend Developer – Comisión 26134
